@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact | Save Our Planet</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom right, #e8f0d9, #cbb994);
+      color: #3c3c3c;
+      text-align: center;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* 🍃 FALLING LEAVES */
+    .leaves::before, .leaves::after {
+      content: "";
+      position: fixed;
+      top: -10%;
+      width: 100px;
+      height: 100px;
+      background: url("leaf.png") no-repeat center/contain;
+      animation: fall 10s linear infinite;
+      opacity: 0.8;
+      pointer-events: none;
+    }
+
+    .leaves::after {
+      left: 70%;
+      animation-delay: 5s;
+      opacity: 0.6;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+      50% { transform: translateY(50vh) rotate(180deg); opacity: 0.9; }
+      100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+    }
+
+    /* 🌳 SWAYING TREES */
+    .trees::before, .trees::after {
+      content: "";
+      position: fixed;
+      bottom: 0;
+      width: 180px;
+      height: 180px;
+      background: url("tree.png") no-repeat center/contain;
+      animation: sway 6s ease-in-out infinite alternate;
+      opacity: 0.9;
+      pointer-events: none;
+    }
+
+    .trees::before { left: 8%; }
+    .trees::after { right: 8%; animation-delay: 3s; }
+
+    @keyframes sway {
+      0% { transform: rotate(-2deg) scale(1); }
+      100% { transform: rotate(2deg) scale(1.03); }
+    }
+
+    /* HEADER */
+    header {
+      position: relative;
+      height: 300px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      background: linear-gradient(to right, #7ba05b, #b9a173);
+      border-bottom: 3px solid #a67c52;
+      cursor: pointer;
+    }
+
+    header::before, header::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: radial-gradient(circle, rgba(0,0,0,0.05) 5%, transparent 5%);
+      background-size: 30px 30px;
+      animation: smog 12s linear infinite;
+      opacity: 0.6;
+    }
+
+    header::after {
+      animation-duration: 18s;
+      animation-direction: reverse;
+      opacity: 0.4;
+    }
+
+    @keyframes smog {
+      from { background-position: 0 0; }
+      to { background-position: 100px 200px; }
+    }
+
+    h1 {
+      font-size: 64px;
+      z-index: 3;
+      text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+      transition: transform 0.4s ease, text-shadow 0.4s ease;
+    }
+
+    header:hover h1 {
+      transform: scale(1.05);
+      text-shadow: 3px 3px 15px rgba(0,0,0,0.5);
+    }
+
+    /* 🌸 FLOATING PARTICLES */
+    .particle {
+      position: absolute;
+      width: 10px; height: 10px;
+      background: rgba(255,255,255,0.5);
+      border-radius: 50%;
+      opacity: 0.6;
+      animation: floatParticle 10s infinite ease-in-out;
+    }
+
+    @keyframes floatParticle {
+      0% { transform: translateY(0) scale(1); opacity: 0.6; }
+      50% { transform: translateY(-30px) scale(1.2); opacity: 0.9; }
+      100% { transform: translateY(0) scale(1); opacity: 0.6; }
+    }
+
+    /* ✉️ CONTACT FORM BOX */
+    main {
+      display: flex;
+      justify-content: center;
+      padding: 60px 20px;
+      animation: fadeUp 1s ease-in-out;
+      position: relative;
+      z-index: 2;
+    }
+
+    form {
+      background: linear-gradient(to bottom right, #f3f8e3, #d9c8a0);
+      border-radius: 20px;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+      width: 100%;
+      max-width: 720px;
+      padding: 40px;
+      text-align: left;
+      transition: 0.4s ease;
+      animation: floatBox 5s ease-in-out infinite;
+    }
+
+    form:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+      background: linear-gradient(to bottom right, #e4f0ce, #c7b083);
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #5b4629;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 18px;
+      border: 1px solid rgba(0,0,0,0.1);
+      border-radius: 10px;
+      font-size: 16px;
+    }
+
+    button {
+      background: #7ba05b;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 10px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      background: #b9a173;
+      transform: scale(1.05);
+    }
+
+    /* 🔙 BACK BUTTON */
+    a.back-btn {
+      display: inline-block;
+      margin: 40px 0 80px;
+      font-weight: bold;
+      text-decoration: none;
+      color: #5b4629;
+      background: #d8e3c4;
+      padding: 14px 28px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    a.back-btn:hover {
+      background: #b9a173;
+      color: white;
+      transform: scale(1.1);
+    }
+
+    @keyframes floatBox {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="leaves"></div>
+  <div class="trees"></div>
+
+  <header>
+    <h1>Join Us / Contact</h1>
+    <div class="particle" style="top: 20%; left: 10%; animation-delay: 0s;"></div>
+    <div class="particle" style="top: 40%; left: 25%; animation-delay: 2s;"></div>
+    <div class="particle" style="top: 60%; left: 70%; animation-delay: 1s;"></div>
+    <div class="particle" style="top: 30%; left: 80%; animation-delay: 3s;"></div>
+    <div class="particle" style="top: 50%; left: 50%; animation-delay: 1.5s;"></div>
+  </header>
+
+  <main>
+    <form onsubmit="event.preventDefault(); alert('Thanks — your message has been sent (demo)!');">
+      <h2 style="text-align:center; color:#5b4629; margin-bottom:25px;">Get Involved and Make an Impact 🌍</h2>
+      <label for="name">Name</label>
+      <input id="name" type="text" required />
+
+      <label for="email">Email</label>
+      <input id="email" type="email" required />
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="6" required></textarea>
+
+      <div style="text-align:center;">
+        <button type="submit">Send Message</button>
+      </div>
+    </form>
+  </main>
+
+  <a href="index.html" class="back-btn">← Back to Home</a>
+</body>
+</html>

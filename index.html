@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Save Our Planet</title>
+  <style>
+    /* 🌿 GENERAL STYLES */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom right, #d8e3c4, #b2a481); /* pastel green to brown */
+      color: #3c3c3c;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(to right, #7ba05b, #b9a173);
+      padding: 40px 0;
+      border-bottom: 3px solid #a67c52;
+      animation: fadeDown 1s ease-in-out;
+    }
+
+    header h1 {
+      font-size: 70px;
+      margin: 0;
+      color: #f5f5f5;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+    }
+
+    nav {
+      margin-top: 20px;
+    }
+
+    nav a {
+      color: #fff;
+      font-weight: bold;
+      text-decoration: none;
+      margin: 0 25px;
+      font-size: 22px;
+      transition: color 0.3s, transform 0.3s;
+    }
+
+    nav a:hover {
+      color: #f0e6d2;
+      transform: scale(1.1);
+    }
+
+    /* 🌱 SECTIONS */
+    .section {
+      padding: 80px 20px;
+      animation: fadeUp 1.2s ease-in-out;
+    }
+
+    .section:nth-child(even) {
+      background: linear-gradient(to bottom right, #e8f0d9, #cbb994);
+    }
+
+    .section h2 {
+      font-size: 48px;
+      color: #5b4629;
+      margin-bottom: 20px;
+    }
+
+    .section p {
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 20px;
+      line-height: 1.8;
+      color: #4b3f2f;
+    }
+
+    /* 🌳 BOX STYLES */
+    .box-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-top: 50px;
+    }
+
+    .box {
+      background: linear-gradient(to bottom right, #dfe8cc, #cbb994);
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 30px;
+      width: 280px;
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+
+    .box:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+
+    .box img {
+      width: 90px;
+      height: 90px;
+      object-fit: contain;
+      margin-bottom: 15px;
+    }
+
+    .box h3 {
+      color: #5b4629;
+      margin-bottom: 10px;
+    }
+
+    .box p {
+      color: #4b3f2f;
+      font-size: 17px;
+    }
+
+    /* 🌍 FOOTER */
+    footer {
+      background: linear-gradient(to right, #8f7b58, #6f8b52);
+      padding: 25px;
+      color: #f5f5f5;
+      font-size: 16px;
+      margin-top: 50px;
+      animation: fadeUp 1s ease-in-out;
+    }
+
+    /* 🌟 ANIMATIONS */
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Save Our Planet</h1>
+    <nav>
+      <a href="causes.html">Causes</a>
+      <a href="solutions.html">Solutions</a>
+      <a href="getinvolved.html">Get Involved</a>
+    </nav>
+  </header>
+
+  <section class="section">
+    <h2>Together for a Greener Tomorrow</h2>
+    <p>Let’s care for the Earth — our shared home. Through unity, awareness, and action, we can preserve the beauty of nature for generations to come.</p>
+    <div class="box-container">
+      <div class="box">
+        <img src="tree.png" alt="Tree Logo">
+        <h3>Plant More Trees</h3>
+        <p>Trees clean the air, store carbon, and support life on Earth.</p>
+      </div>
+      <div class="box">
+        <img src="recycle.png" alt="Recycle Logo">
+        <h3>Reduce Waste</h3>
+        <p>Recycling and mindful consumption protect our natural resources.</p>
+      </div>
+      <div class="box">
+        <img src="earth.png" alt="Earth Logo">
+        <h3>Protect Wildlife</h3>
+        <p>Every creature has a purpose — safeguard biodiversity for balance.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Save Our Planet | All Rights Reserved
+  </footer>
+</body>
+</html>
+s
